@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-python-platform",
+  "iv": "WT4ajVNiftWKG0GV",
+  "authTag": "Hr6XnZ3qygmyxTv8W4jSVQ",
+  "ciphertext": "kpKY3eIL0qfLpzyV7_yWh8zkpGmRKxhMUynWY5zS53WhD9EPGOJg9dVH97tqaBMpIPMtAXNLYIAsoU0vLq5B51DzIUfZE2YzCBbh1eVB1NsxuuDs9sspU1ZNHt17zoPjac-pFxkDD7u6ofVtN56jab5Xp-aBMx9jU3S9IVB7EvB57DDERPKRzbhJHKotrcGY4LPDDeKbij5F6uVOi-uh2x_e9BkEuBQmeWn195pI2_r1emJURhEQGpJIA2enF9dfaLb75MRXTyLGXN0Gk6nZ--bW4DqQjlJEVsaN9Ki3MUGYjMqLqq7kz-AvKVWsjanzgdQEz4JTl9_CZ3rfm1keha2RT9L3WbpDHGrL3Zgz1smade4IxrqvrhdpPSMzOvd8qBGKfSCpiWGZuGH2ZCFg6f3KqjXISlUVF5VFvpyHoyMV5PrTS6Eghq5eOYNZq9Kc3xNUlEqfUufbpY6jGqt508L08BUu4iiFI2l49UDkMdQjA4D9c6WcA2PApEIauSfSATzf0mMcfZJEzjw3KZLQzs7GIhTqMB1uYI0Olp_N4BPm2GPfImZ93f_nX_I4NuYTiUp4iWKEEh-vWxLJGPuo3QvefIqk2EtGp-9K9vP6Dc1SxHTBsocXb9NY7cnIbI9smEvu-goTgU9VmstK9JK4QrVdknKLRn_iryMUjDeuJQSVdjPxF_NLsHixrwKDq57KqJD_z_4TD6GAbSRvfY1UHe3vitpTB5da-JBRuDEYEQ",
+  "encryptedAt": "2026-12-11T10:32:13.662Z"
+}
