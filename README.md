@@ -1,53 +1,82 @@
-# ECO-SYS Python Platform
+<!-- ECO-SYS LICENSE BRANDING START -->
+<p align="center">
+  <a href="https://docs.github.com/en/site-policy"><img src="./public/assets/GIT.png"
+         alt="Git"
+         width="116"
+         height="61"
+         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.0661619230.com"><img src="./public/assets/LOGOO.png"
+         alt="ECO-SYS"
+         width="116"
+         height="116"
+         style="object-fit:scale-down; vertical-align:middle; margin:0px 0px;"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://opensource.org/licenses/MIT"><img src="./public/assets/MIT.png"
+         alt="MIT License"
+         width="116"
+         height="61"
+         style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
+</p>
+<!-- ECO-SYS LICENSE BRANDING END -->
 
-> A local starter for Python Platform in language and build tooling.
+<div align="center">
 
-## What this repository is for
+# eco-python-platform
 
-This repository is the ECO-SYS starting point for **Python Platform**. Its focus is describing language, framework, or build-tool checks. Use it to explore the problem area, add domain rules, and validate changes locally.
+**ECO-SYS | Python Platform Project**
 
-## What it can do today
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-python-platform/blob/main/LICENSE.md)
+[![Technology: React and TypeScript](https://img.shields.io/badge/Technology-React%20and%20TypeScript-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-python-platform)
 
-The current demo validates a unique list of runtimes and models lint/build/test checks. It does not compile or execute the named language or framework.
+</div>
 
-## What you will find
+---
 
-- `src/core.js` — tested domain helpers for the language tooling demo.
-- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
-- `public/` — the local interface and its styles.
-- `test/core.test.js` — unit and HTTP tests.
-- `docs/` — architecture and development notes.
-- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+## Overview
 
-## What solution you get
+**eco-python-platform** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-A tested contract for describing a build matrix before adding real compiler and toolchain adapters.
+## Project layout
 
-The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE.md - the license terms applying to this repository.
 
-## Run it
+## Development
 
-Requirements: Node.js 22+ and npm 10+.
+The primary implementation technology is **React and TypeScript**.
 
-```sh
+```powershell
 npm ci
 npm run dev
-```
-
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-Run the checks before changing or sharing the starter:
-
-```sh
-npm run lint
 npm run build
-npm test
 ```
 
-## Next steps
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-Connect the target toolchain, pin supported versions, and run its actual compiler, linter, and tests in CI.
+## ECO-SYS integration
 
-## Scope
+This repository includes an ecosystem config and an AES-256-GCM sealed config. The
+GitHub Actions workflow uses the repository secret `ECO_ENCRYPTION_KEY` to create
+and verify the encrypted artifact. Keep that key in repository Actions secrets;
+never commit the key itself.
 
-This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-python-platform/blob/main/LICENSE.md).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-python-platform) | [README](https://github.com/simoouahbiGHALINOA/eco-python-platform#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-python-platform/blob/main/LICENSE.md)
+
+</div>
