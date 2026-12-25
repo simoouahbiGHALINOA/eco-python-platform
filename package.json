@@ -1,5 +1,5 @@
 {
-  "name": "eco-python-platform",
+  "name": "@eco/python-platform",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
